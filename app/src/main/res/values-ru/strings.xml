@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Прогноз погоды</string>
+    <string name="today">Сегодня</string>
+    <string name="hourly_forecast">Почасовой прогноз</string>
+    <string name="daily_forecast">Прогноз на 7 дней</string>
+    <string name="precipitation_probability_label">Вероятность осадков</string>
+    <string name="weather_screen_title">Погода</string>
+    <string name="loading_text">Загрузка...</string>
+    <string name="error_label">Ошибка</string>
+    <string name="cities_screen_title">Города</string>
+    <string name="city_search_screen_title">Поиск города</string>
+    <string name="current_city_label">Текущий город</string>
+    <string name="city_search_hint">Введите название города</string>
+    <string name="search_button_text">Найти</string>
+    <string name="city_search_help_text">Введите название города и выполните поиск</string>
+    <string name="city_not_found_text">Города не найдены</string>
+    <string name="default_city_display_name">Ижевск</string>
+    <string name="default_city_query_name">Izhevsk</string>
+    <string name="default_city_country">RU</string>
+    <string name="error_city_not_found">Город не найден</string>
+    <string name="error_unknown">Неизвестная ошибка</string>
+    <string name="weather_clear">Ясно</string>
+    <string name="weather_cloudy">Облачно</string>
+    <string name="weather_fog">Туман</string>
+    <string name="weather_drizzle">Морось</string>
+    <string name="weather_rain">Дождь</string>
+    <string name="weather_snow">Снег</string>
+    <string name="weather_shower">Ливень</string>
+    <string name="weather_thunderstorm">Гроза</string>
+    <string name="weather_unknown">Неизвестно</string>
+</resources>
